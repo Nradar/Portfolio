@@ -31,8 +31,6 @@ export const projects: Project[] = [
     badge: 'Live Product',
     featured: true,
     link: 'https://fifa.tczhao.ca',
-    image: '/projects/cornova-live.png',
-    imageAlt: 'Cornova Live landing page — FIFA 2026 streaming platform',
     description:
       'A self-hosted IPTV platform I built to watch FIFA World Cup 2026 with friends and family. It aggregates multi-region M3U streams, proxies and transcodes them for browser playback, and adds live schedules, match events, chat, and danmaku — deployed on Docker at home.',
     highlights: [
